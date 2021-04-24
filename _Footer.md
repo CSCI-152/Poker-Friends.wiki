@@ -1,1 +1,2 @@
-_Micah Mercado, Harpreet Ghag, David Andrade, Dylan Messenger_
+**Poker-Friends Team:**
+_Micah Mercado | Harpreet Ghag | David Andrade | Dylan Messenger_
