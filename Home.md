@@ -121,7 +121,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 # **3. Requirements**
 -------------------
 
-## 3.1 UI Requirements Landing, Login, Join Game, Poker Game, Account Statistics, Leaderboard screens etc.
+## 3.1 UI Requirements Landing, Login, Join Game, Poker Game, Account Statistics, Leaderboard screens, etc.
 
 ### ID: UIR1 Landing Screen
 * Description: This is the landing screen of the app when it starts up, it contains a button for rules and going to either login or sign up.
@@ -185,7 +185,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 
 ### ID: UIR13 Create Game Screen
 * Description: A screen containing required information to create a new game of Poker: the game name, a slider for the buy-in of chips, and the option for either a public or private game.
-* Rationale: For the user to be able to create a game of Pokerand have others join in on it.
+* Rationale: For the user to be able to create a game of Poker and have others join in on it.
 * Dependency: UIR5
 
 ### ID: UIR14 Join Game Screen
@@ -211,7 +211,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: N/A
 
 ### ID: FR2 View Landing Screen
-* Descrption: When the app starts the user can either go to login or sign up screens.
+* Description: When the app starts the user can either go to login or sign up screens.
 * Rationale: For the user to be able to get started on the app.
 * Dependency: FR1
 
@@ -236,7 +236,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: FR5
 
 ### ID: FR7 View Account Stats
-* Description: The user can see information regarding their account in terms of Poker games: wns, losses, win loss ratio, games played, current chip balance, life time earnings, life time losses.
+* Description: The user can see information regarding their account in terms of Poker games: wins, losses, win loss ratio, games played, current chip balance, life time earnings, life time losses.
 * Rationale: For the user to see their account history.
 * Dependency: FR6
 
@@ -294,7 +294,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 
 ### **3.3.1 Response UI:**
 * Description: User interaction such as touches and presses to buttons along with entries to forms should no longer take more than 3 seconds more or less.
-* Rationale: For the user to have a comfortable and responsive user experience overall. Additionaly, the responsive feedback will let them know the client is not bugged or broken.
+* Rationale: For the user to have a comfortable and responsive user experience overall. Additionally, the responsive feedback will let them know the client is not bugged or broken.
 
 ### **3.3.2 Network/Database Connectivity:**
 * Description: All functions and interactions involving the database should take no longer than 5 seconds more or less to respond back and forth along with requests.
