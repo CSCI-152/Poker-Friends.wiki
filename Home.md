@@ -120,9 +120,88 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 
 ## **3. Requirements**
 -------------------
-### UNDER CONSTRUCTION
 
+3.1 UI Requirements Landing, login, join game, game, account statistics, leadeboard screens etc.
 
+ID: UIR1 Landing Screen
+* Description: When the app starts the user can either login with an existing account or sign up to make an account on this screen.
+* Rationale: The app needs a place to start somewhere and this is it.
+* Dependency: N/A
+
+ID: UIR2 Rules Screen/Pop-Up
+* Description: A basic outline of how Poker Texas Hold Em is played - contains additional information via hyperlink.
+* Rationale: For new players or users to get an understanding of the game before playing.
+* Dependency: N/A
+
+ID: UIR3 Sign Up Screen
+* Description: A screen containing 3 forms to sign up: username, email, and password.
+* Rationale: For new users to be able to use the app and sign in to play.
+* Dependency: UIR1
+
+ID: UIR4 Login Screen
+* Description: A screen containing forms to login with an email and password. It also contains buttons to the forgot password and sign up screen.
+* Rationale: For users to be able to login and play after signing up.
+* Dependency: UIR1
+
+ID: UIR5 Home Page
+* Description: A screen containing several buttons to other places on the app. On screen information and buttons includes joining or continuing a game, creating a game, chip balance, rules, account stats, friends, account settings, and a log out button.
+* Rationale: For users to navigate through the app and access different screens.
+* Dependency: UIR4
+
+ID: UIR6 Account Stats
+* Description: A screen containing a user's information: wins, losses, win loss ratio, games played, current chip balance, life time earnings, life time losses.
+* Rationale: For the user to be able to check the history their account in terms of games.
+* Dependency: UIR5
+
+ID: UIR7 Friends List
+* Description: A screen containing information regarding friends. They can find friends via email, see friend requests, and who is on their friends list.
+* Rationale: For the user to be able to see their friends and add them.
+* Dependency: UIR5
+
+ID: UIR8 Account Settings
+* Description: A screen containing information to screens of password reset, change username, change email, and delete the account.
+* Rationale: For the user to be able to do changes regarding their account.
+* Dependency: UIR5
+
+ID: UIR9 Password Reset
+* Description: A screen containing a form requiring the email signed up with to reset the password.
+* Rationale: For the user to be able to reset their password.
+* Dependency: UIR8
+
+ID: UIR10 Change Username
+* Description: A screen containing a form requiring the newly desired username to change their username to that.
+* Rationale: For the user to be able to change their username.
+* Dependency: UIR8
+
+ID: UIR11 Change Email
+* Description: A screen containing a form requiring the newly desired email to change their email to that.
+* Rationale: For the user to be able to do change their email.
+* Dependency: UIR8
+
+ID: UIR12 Delete Account
+* Description: A screen containing a yes or no button prompt if they wish to delete their account.
+* Rationale: For the user to be able to delete their account.
+* Dependency: UIR8
+
+ID: UIR13 Create Game
+* Description: A screen containing required information to create a new game of Poker: the game name, a slider for the buy-in of chips, and the option for either a public or private game.
+* Rationale: For the user to be able to create a game of Pokerand have others join in on it.
+* Dependency: UIR5
+
+ID: UIR14 Join Game
+* Description: A screen containing a list of available games to join.
+* Rationale: For the user to be able to join a game of Poker.
+* Dependency: UIR5
+
+ID: UIR15 Poker Game
+* Description: The Poker Texas Hold Em game screen. It contains buttons for raise, call, fold, your hand, the board, other players' names or avatars, and the button to bring up chat.
+* Rationale: For the user to be able to play a game of Poker.
+* Dependency: UIR13 UIR14
+
+ID: UIR16 Poker Game Chat
+* Description: A chat window screen containing other players' chat messages and a form to enter your message along with a button to exit.
+* Rationale: For the user to be able to talk to other players during the game.
+* Dependency: UIR15
 
 
 # 4. Prioritization
