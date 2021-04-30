@@ -1,5 +1,5 @@
 # Wiki Tab
-**Poker-Friends- CSCI 152 Spring 2021 Project**
+**Poker-Friends --- CSCI 152 Spring 2021 Project**
 
 **1. Introduction**
 
@@ -289,6 +289,20 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Description: The user can chat to other players - viewing what other players sent and sending their own messages.
 * Rationale: For the players to be able to communicate with each other.
 * Dependency: FR16
+
+## 3.3 Non-Functional Requirements
+
+### **3.3.1 Response UI:**
+* Description: User interaction such as touches and presses to buttons along with entries to forms should no longer take more than 3 seconds more or less.
+* Rationale: For the user to have a comfortable and responsive user experience overall. Additionaly, the responsive feedback will let them know the client is not bugged or broken.
+
+### **3.3.2 Network/Database Connectivity:**
+* Description: All functions and interactions involving the database should take no longer than 5 seconds more or less to respond back and forth along with requests.
+* Rationale: For the database to not be unresponsive and prevent flooding or the slow down of database requests and responses.
+
+### **3.3.3 Account Security:**
+* Description: Passwords are securely provided and stored by Firebase Authentication with users unable to access or view it.
+* Rationale: For the security of user accounts, they should not be breached since there are layers of security provided by Firebase.
 
 
 # 4. Prioritization
