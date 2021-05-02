@@ -33,6 +33,8 @@
 
 **5. Diagrams**
 
+**6. Test Cases**
+
 -----------------------------------------------------------------------
 
 # **1. INTRODUCTION**
@@ -325,3 +327,11 @@ of the app.
 
 ### Wireframes
 ![](https://cdn.discordapp.com/attachments/746152925704749236/835652569443205120/Poker_Friends_Wire_Frames.png)
+
+# 6. Test Cases
+-------------------
+### **Example Snippets of Test Cases** 
+![](https://cdn.discordapp.com/attachments/746152925704749236/838289103786213386/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/838289584692527104/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/838289486638481408/unknown.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/838289301778464798/unknown.png)
