@@ -146,7 +146,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: UIR1
 
 ### ID: UIR5 Home Screen
-* Description: A screen containing several buttons to other places on the app. On screen information and buttons includes joining or continuing a game, creating a game, chip balance, rules, account stats, friends, account settings, and a log out button.
+* Description: A screen containing several buttons to other places on the app. On screen information and buttons includes joining or continuing a game, creating a game, chip balance, rules, account stats, friends, account settings, leaderboard and a log out button.
 * Rationale: For users to navigate through the app and access different screens.
 * Dependency: UIR4
 
@@ -205,6 +205,11 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Rationale: For the user to be able to talk to other players during the game.
 * Dependency: UIR15
 
+### ID: UIR17 Leaderboard Screen
+* Description: A screen containing all players with their chips, wins, chips won, and chips lost sorted from ascending to descending top to bottom. There are filters to sort by said characteristics.
+* Rationale: For the user to be able to view other players and themselves stats.
+* Dependency: UIR5
+
 ## 3.2 Functional Requirements
 
 ### ID: FR1 Launch and Run Poker-Friends App
@@ -233,7 +238,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: FR2 FR4
 
 ### ID: FR6 View Home Screen
-* Description: A home screen for the user to be able to access multiple functions of the app including: joining or continuing a game, creating a game, viewing chip balance, rules, account stats, friends, account setting functions, and log out.
+* Description: A home screen for the user to be able to access multiple functions of the app including: joining or continuing a game, creating a game, viewing chip balance, rules, account stats, friends, account setting functions, leaderboard and log out.
 * Rationale: For the user to be able to access different functions of the app.
 * Dependency: FR5
 
@@ -291,6 +296,11 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Description: The user can chat to other players - viewing what other players sent and sending their own messages.
 * Rationale: For the players to be able to communicate with each other.
 * Dependency: FR16
+
+### ID: FR18 View Leaderboard
+* Description: The user can view stats of chips, wins, chips won, and chips lost in terms of ranking (ascending to descending). This can be filtered with buttons on the top for their respective characteristics.
+* Rationale: For the user to be able to view stats regarding others and themselves.
+* Dependency: FR6
 
 ## 3.3 Non-Functional Requirements
 
