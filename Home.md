@@ -330,7 +330,7 @@ of the app.
 # 5. Diagrams
 -------------------
 ### Use Case Diagram
-![](https://cdn.discordapp.com/attachments/746152925704749236/835651889336680508/Poker_Friends_Use_Case_Diagram.png)
+![](https://cdn.discordapp.com/attachments/746152925704749236/838562137592954910/Poker_Friends_Use_Case_Diagram_FIX.png)
 
 ### Sequence Diagram: Playing Poker 
 ![](https://cdn.discordapp.com/attachments/746152925704749236/835652504943198218/Poker_Friends_Play_Sequence_Diagram.png)
