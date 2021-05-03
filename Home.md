@@ -104,6 +104,9 @@ end side (login screen of Poker-Friends). Developers of the app are able to alte
 
 ![](https://cdn.discordapp.com/attachments/838915646875893790/838916965871255552/Screen_Shot_2021-05-03_at_4.13.39_PM.png)
 
+![](https://cdn.discordapp.com/attachments/838915646875893790/838918343746388008/Screen_Shot_2021-05-03_at_4.19.39_PM.png)
+![](https://cdn.discordapp.com/attachments/838915646875893790/838918412599296030/Screen_Shot_2021-05-03_at_4.15.38_PM.png)
+
 
 **Example User Register:**
 
