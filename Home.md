@@ -161,7 +161,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: UIR5
 
 ### ID: UIR8 Account Settings Screen
-* Description: A screen containing information to screens of password reset, change username, change email, and delete the account.
+* Description: A screen containing information to screens of password reset, change username, change email, change avatar and delete the account.
 * Rationale: For the user to be able to do changes regarding their account.
 * Dependency: UIR5
 
@@ -210,6 +210,11 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Rationale: For the user to be able to view other players and themselves stats.
 * Dependency: UIR5
 
+### ID: UIR18 Change Avatar Screen
+* Description: A screen containing a button to upload a user's own picture for their avatar or profile picture to be displayed in the game and account settings screens.
+* Rationale: For the user to be able to change their avatar.
+* Dependency: UIR8
+
 ## 3.2 Functional Requirements
 
 ### ID: FR1 Launch and Run Poker-Friends App
@@ -253,7 +258,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Dependency: FR6
 
 ### ID: FR9 View Account Settings
-* Description: The user can access this the account settings to do specific functions related to their account such as: password reset, change username, change email, and delete account on their respective screens.
+* Description: The user can access this the account settings to do specific functions related to their account such as: password reset, change username, change email, change avatar and delete account on their respective screens.
 * Rationale: For the user to change certain information regarding their own account.
 * Dependency: FR6
 
@@ -301,6 +306,11 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Description: The user can view stats of chips, wins, chips won, and chips lost in terms of ranking (ascending to descending). This can be filtered with buttons on the top for their respective characteristics.
 * Rationale: For the user to be able to view stats regarding others and themselves.
 * Dependency: FR6
+
+### ID: FR19 Change Avatar
+* Description: The user can change their avatar or profile picture by uploading their own image from their device file system.
+* Rationale: For the user to be able to change their avatar.
+* Dependency: FR9
 
 ## 3.3 Non-Functional Requirements
 
