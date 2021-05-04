@@ -105,20 +105,20 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 ![](https://cdn.discordapp.com/attachments/838915646875893790/838918412599296030/Screen_Shot_2021-05-03_at_4.15.38_PM.png)
 
 
-**Example User Register:**
+### **Example User Register:**
 
 ![](https://cdn.discordapp.com/attachments/746152925704749236/835642959143764008/unknown.png)
 
 
-**Example User Login:**
+### **Example User Login:**
 
 ![](https://cdn.discordapp.com/attachments/746152925704749236/835643486027120680/unknown.png)
 
-**Example Game Screen:**
+### **Example Game Screen:**
 
 ![](https://cdn.discordapp.com/attachments/801956594312937503/838945496366055434/2021-05-03.png)
 
-**Example Game Chat Room:**
+### **Example Game Chat Room:**
 
 ![](https://cdn.discordapp.com/attachments/801956594312937503/838945667426549780/2021-05-03_1.png)
 
