@@ -59,7 +59,7 @@ It should be noted that there is no actual real life transactions/betting of mon
 ## **1.3 Overview**
 
 Poker-Friends will be comprised of several technologies in a full stack setting. 
-Those technologies being React Native, Firebase, and Expo.
+Those technologies being React Native and Firebase (along with its subsidiaries.
 Using these technologies, we will fully create our game, with all features listed in the Scope section (1.2).
 We go into further details in the next section - Description.
 
@@ -91,7 +91,7 @@ Firebase's suite of tools including Authentication, Realtime Database, Firestore
 
 Firebase Realtime Database is used for data that is quickly needed and changes frequently. Thus, some user information and game data is stored there. Firebase Realtime Database is optimal using flattened data structures making some duplicate data necessary for listing public games and storing the data of the public game. Each subsection of the Realtime database has differing security rules to allow users to manipulate their own data only and not others. All data on Realtime Database requires the user to be authenticated.
 
-Firebase Firestore is used for chat, so admins and developers can reference any chat logs in the future for vulgarity, and other indecent behavior.
+Firebase Firestore is used for chat, admins and developers can reference any chat logs in the future for vulgarity and other indecent behavior.
 
 
 ### **Example Storage of user account & game information in Firebase Realtime Database:**
