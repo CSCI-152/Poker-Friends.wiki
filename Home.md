@@ -72,7 +72,9 @@ We go into further details in the next section - Description.
 ## **2.1 Product Components**
 
 This is the basic layout of how users on PF will interact with the database (for friends list, leaderboard, and games).
-![](https://cdn.discordapp.com/attachments/746152925704749236/773258526272651284/unknown.png)
+
+
+![](https://cdn.discordapp.com/attachments/838915646875893790/838935009662337024/unknown.png)
 
 ## **2.1.1 The Client**
 
@@ -83,18 +85,13 @@ React Native (Javascript library). This will help our app development process be
 
 ## **2.1.2 The Server**
 
-The server (Expo) is placed between the client (Poker-Friends) and the database (Firebase Realtime Database and Firestore). This is where user requests are handled.
-This is done by using routes (getting and posting) that send and recieve information from the client to the server where 
-our data is then saved in the database. When a user decides to login or register, this is sent to the 
-server-side which is connected to the database. Same goes for the game itself and actions done there such as the total winnings and betting. The server will also handle any errors that become present and are redirected to the client if relevant. 
+Firebase's suite of tools including Authentication, Realtime Database, Firestore, Storage act as the back bone for the client-side. The mobile application sends user credentials to Firebase Authentication for verification. Afterwards, the user can access the Realtime Database of Firebase to check their data such as friends, statistics, and as well as creating and joining games. All the game data is stored on Realtime Database that the player of the game can access and manipulate. The user stores their avatar on Firebase Storage, and can be fetched by other players.
 
 ## **2.1.3 The Database**
 
-Firebase Realtime Database will be the database that holds the information regarding Poker games and users.
-Firestore is used for the chat feature.
-The user needs to authenticate themselves to access the stored user data in the database, and this is done
-by signing in where we will compare the password in the database with the password they input in the front
-end side (login screen of Poker-Friends). Developers of the app are able to alter or edit the stored data in the database if needed.
+Firebase Realtime Database is used for data that is quickly needed and changes frequently. Thus, some user information and game data is stored there. Firebase Realtime Database is optimal using flattened data structures making some duplicate data necessary for listing public games and storing the data of the public game. Each subsection of the Realtime database has differing security rules to allow users to manipulate their own data only and not others. All data on Realtime Database requires the user to be authenticated.
+
+Firebase Firestore is used for chat, so admins and developers can reference any chat logs in the future for vulgarity, and other indecent behavior.
 
 
 ### **Example Storage of user account & game information in Firebase Realtime Database:**
@@ -153,7 +150,7 @@ logging in, creating a game, joining a game, chatting in the game, playing the g
 * Rationale: For users to navigate through the app and access different screens.
 * Dependency: UIR4
 
-### ID: UIR6 Account Stats Screen
+### ID: UIR6 Account Statistics Screen
 * Description: A screen containing a user's information: wins, losses, win loss ratio, games played, current chip balance, life time earnings, life time losses.
 * Rationale: For the user to be able to check the history their account in terms of games.
 * Dependency: UIR5
