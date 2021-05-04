@@ -114,6 +114,14 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 
 ![](https://cdn.discordapp.com/attachments/746152925704749236/835643486027120680/unknown.png)
 
+**Example Game Screen:**
+
+![](https://cdn.discordapp.com/attachments/801956594312937503/838945496366055434/2021-05-03.png)
+
+**Example Game Chat Room:**
+
+![](https://cdn.discordapp.com/attachments/801956594312937503/838945667426549780/2021-05-03_1.png)
+
 ## **2.2 Users**
 
 The PF app will have users. The users have functionality 
