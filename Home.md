@@ -348,18 +348,18 @@ of the app.
 # 5. Diagrams
 -------------------
 ### Use Case Diagram
-![](https://cdn.discordapp.com/attachments/746152925704749236/838562137592954910/Poker_Friends_Use_Case_Diagram_FIX.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Use%20Case%20Diagram%20FIX.png)
 
 ### Sequence Diagram: Playing Poker 
-![](https://cdn.discordapp.com/attachments/746152925704749236/835652504943198218/Poker_Friends_Play_Sequence_Diagram.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Play%20Sequence%20Diagram.png)
 
 ### Wireframes
-![](https://cdn.discordapp.com/attachments/746152925704749236/835652569443205120/Poker_Friends_Wire_Frames.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/Poker%20Friends%20Wire%20Frames.png)
 
 # 6. Test Cases
 -------------------
 ### **Example Snippets of Test Cases** 
-![](https://cdn.discordapp.com/attachments/746152925704749236/838289103786213386/unknown.png)
-![](https://cdn.discordapp.com/attachments/746152925704749236/838289584692527104/unknown.png)
-![](https://cdn.discordapp.com/attachments/746152925704749236/838289486638481408/unknown.png)
-![](https://cdn.discordapp.com/attachments/746152925704749236/838289301778464798/unknown.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/GitHub%20Images/Test%20Cases%201.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/GitHub%20Images/Test%20Cases%202.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/GitHub%20Images/Test%20Cases%203.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/84d6d4aed0044c11d2e090efc625be31f3097944/GitHub%20Images/Test%20Cases%204.png)
