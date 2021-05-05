@@ -74,7 +74,7 @@ We go into further details in the next section - Description.
 This is the basic layout of how users on PF will interact with the database (for friends list, leaderboard, and games).
 
 
-![](https://cdn.discordapp.com/attachments/838915646875893790/838935009662337024/unknown.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Server.png)
 
 ## **2.1.1 The Client**
 
@@ -96,37 +96,37 @@ Firebase Firestore is used for chat, admins and developers can reference any cha
 
 ### **Example Storage of user account & game information in Firebase Realtime Database:**
 
-![](https://cdn.discordapp.com/attachments/838915646875893790/838918653981491210/Screen_Shot_2021-05-03_at_4.22.52_PM.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/User%20Data.png)
 
 
-![](https://cdn.discordapp.com/attachments/838915646875893790/838916965871255552/Screen_Shot_2021-05-03_at_4.13.39_PM.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Game%20Data.png)
 
-![](https://cdn.discordapp.com/attachments/838915646875893790/838918343746388008/Screen_Shot_2021-05-03_at_4.19.39_PM.png)
-![](https://cdn.discordapp.com/attachments/838915646875893790/838918412599296030/Screen_Shot_2021-05-03_at_4.15.38_PM.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Game%20Data%20Subarray.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Games.png)
 
 
 ### **Example User Register:**
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/835642959143764008/unknown.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Sign%20In.png)
 
 
 ### **Example User Login:**
 
-![](https://cdn.discordapp.com/attachments/746152925704749236/835643486027120680/unknown.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/b8b6d61021c99326f60617ac0fac3b7d48f69b94/GitHub%20Images/Login.png)
 
 ### **Example Game Screen:**
 
-![](https://cdn.discordapp.com/attachments/801956594312937503/838945496366055434/2021-05-03.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/01caac12442f282666450897c57695cc505891f0/GitHub%20Images/Game%20Screen.png)
 
 ### **Example Game Chat Room:**
 
-![](https://cdn.discordapp.com/attachments/801956594312937503/838945667426549780/2021-05-03_1.png)
+![](https://github.com/CSCI-152/Poker-Friends/blob/01caac12442f282666450897c57695cc505891f0/GitHub%20Images/Game%20Chat.png)
 
 ## **2.2 Users**
 
 The PF app will have users. The users have functionality 
 that is provided through the client/app.Some examples include creating an account,
-logging in, creating a game, joining a game, chatting in the game, playing the game, viewing account statistics, and changing/editing account infomration such as the username and password along with resetting the password.
+logging in, creating a game, joining a game, chatting in the game, playing the game, viewing account statistics, and changing/editing account information such as the username and password along with resetting the password.
 
 # **3. Requirements**
 -------------------
